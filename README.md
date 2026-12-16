@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/public/epistemic-oop.png" alt="Epos app icon" width="128" height="128" />
+<img src="epistemic-oop.svg" alt="Epos app icon" width="128" height="128" />
 
 <br />
 
